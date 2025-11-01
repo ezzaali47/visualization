@@ -10,24 +10,30 @@
 - For each visualization (good and bad):  
     - Explain (with reference to material covered up to date, along with readings and other scholarly sources, as needed) why you classified that visualization the way you did.
       ```
-      Your answer...
+      Good Example: https://public.tableau.com/app/profile/pradeepkumar.g/viz/WebTrafficDashboardRedesign/Cockpit
+      This visualisation stands out as good because it leverages best practices for clear, accurate, and audience-appropriate presentation. First, it uses an interactive dashboard layout that allows users to explore data without being overwhelmed. The colour palette is cohesive, offering contrast between categories while remaining consistent with design conventions (colour used to differentiate rather than distract). The chart types are appropriate: for web traffic metrics, time-series, categorical breakdowns, and filters are used rather than forcing all in one pie chart or other poor format. The dashboard also includes context: clear labels, legends, and tool-tips allow the user to interpret the data accurately (not simply infer). It avoids common pitfalls such as truncated axes or misleading scales, which are known to distort conclusions. The combination of interactive capability, clean design, suitable chart types, and supportive annotation means the viewer quickly grasps key insights (e.g., traffic trends, top sources) and can act on them. This aligns with storytelling in data visualisations: presenting the message clearly while letting the user explore deeper. In general, it communicates effectively, looks professional, and respects the viewer’s cognitive load.
 
 
-
-
-
-
+      Bad Example: https://www.reddit.com/r/dataisugly/comments/1cc4rbn/crushing_victory/
+      This visualisation is a poor example of data communication because it breaks several rules of effective chart design, leading to misleading perception. One major flaw is the truncated y-axis: although the actual difference (46 % vs 47 %) is trivial, the chart’s y-axis is scaled such that the bars appear dramatically different. Truncating axes distorts human perception of magnitude and exaggerates minor differences. 
+      A second flaw is the wrong chart type for the message: the visual is presented as a regular bar chart but the magnitude difference is so small that perhaps a line chart, dot plot, or simply a numeric display would better convey the point. 
+      A third flaw is lack of context: viewers are not given full background on sample size, error margins, what “46 % vs 47 %” refer to, nor are these percentages anchored within a broader story. Without context, consumers may draw false conclusions. 
+      Additionally, colour and legend issues may exist if the chart uses similar colours or lacks clear labels, compounding the interpretive burden. Because of these issues, the visualization is misleading: it visually amplifies a small difference, potentially convincing viewers that a meaningful gap exists when in fact it’s minimal. The viewer’s trust may be undermined when they learn the true data, and decision-making based on this could be flawed. From a data-literacy standpoint, it fails the test of honest representation.  Furthermore, the visual increases cognitive load rather than easing understanding: instead of presenting insight, it invites suspicion and confusion.
 
       ```
     - How could this data visualization have been improved?  
       ```
-      Your answer...
+      Good Example: https://public.tableau.com/app/profile/pradeepkumar.g/viz/WebTrafficDashboardRedesign/Cockpit
+      - While interactivity is present, a short guided narrative or “key insight” panel could help users unfamiliar with dashboards draw the correct conclusion quickly.
+      - A colour-blind accessible palette could be explicitly noted/improved to ensure inclusive design.
+      - For print/export mode, a static version with simplified layout could be provided, so users who cannot interact still get the core story.
 
 
-
-
-
-
+      Bad Example: https://www.reddit.com/r/dataisugly/comments/1cc4rbn/crushing_victory/
+      - Start the y-axis at zero (or clearly indicate in the axis that the scale has been intentionally truncated) so that the visual reflects true magnitude and does not exaggerate differences.
+      - Replace the bar chart with a dot plot or small-multiple line chart showing the 46 % and 47 % values side-by-side with error bars or confidence intervals to emphasise how similar they are.
+      - Provide clear context: e.g., “Based on survey of N=1,200 respondents, margin of error,” and a short caption explaining the small difference in practical terms.
+      - Use distinct colours or shading to highlight comparison, and add data labels directly on the points so the viewer doesn’t have to rely solely on visual bar lengths.
       
       ```
 - Word count should not exceed (as a maximum) 500 words for each visualization (i.e. 
